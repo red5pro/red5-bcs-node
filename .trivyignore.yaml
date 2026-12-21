@@ -1,0 +1,11 @@
+# Accepted HIGH/CRITICAL trivy findings. New findings fail the SAST job.
+# Remove an entry once it is fixed.
+vulnerabilities:
+  - id: CVE-2026-102990
+    paths:
+      - "package-lock.json"
+    statement: >-
+      basic-ftp 5.3.1 comes in through pubnub 10 -> proxy-agent -> get-uri,
+      which uses it only for ftp:// proxy URLs. The SDK never sets a proxy or
+      talks FTP. The fix needs basic-ftp 6.x, reachable only through a major
+      pubnub upgrade (15.x), tracked separately.

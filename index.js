@@ -510,4 +510,5 @@ class Red5Client {
   }
 }
 
-export default Red5Client;
+module.exports = Red5Client;
+module.exports.default = Red5Client;
